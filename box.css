@@ -1,0 +1,40 @@
+.img1{
+    height: 250px;
+    width: 300px
+}
+button{
+    padding: 5px 90px;
+    height: 35px;
+    border: 10px;
+    color: #7a195afb;
+    border-radius: 20px;
+}
+.card1{
+    
+    width: 300px;
+    text-align: center;
+    font-style: initial;
+    margin-top: 20px;
+    margin-left: 50px;
+    box-shadow: 60px;
+    border-radius: 0 0 10px 10px;
+    color: #e7bdac;
+    background-color: #7a195afb
+    
+}
+.card{
+    width: 350px;
+    border: 1px solid #130c10fb;
+    padding: 10px;
+    border-radius: 16px;
+    background-color: #7a195afb
+
+}
+.card-img{
+    width: 100%;
+    height: 300px;
+    border-radius: 16px;
+}
+.car{
+    display: flex;
+}
